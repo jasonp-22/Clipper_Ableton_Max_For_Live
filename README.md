@@ -1,4 +1,5 @@
-# Clipper 3
+<img width="1706" height="380" alt="Image 2026-11-27 at 11 28" src="https://github.com/user-attachments/assets/2ed24657-973a-4c8d-ade0-cec4732840d5" />
+# Clipper
 
 A Max for Live audio effect for Ableton Live 12 (Suite or Max for Live). It is a soft/hard clipper for
 drums, buses and the master, with a safety limiter that keeps the output under the ceiling.
